@@ -481,93 +481,15 @@ export default function LicensingPage() {
               </p>
             </div>
             
-            <form className="space-y-6">
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div className="space-y-2">
-                  <Label htmlFor="name">Your Name</Label>
-                  <Input id="name" placeholder="Jane Smith" />
-                </div>
-                <div className="space-y-2">
-                  <Label htmlFor="fundName">Fund Name</Label>
-                  <Input id="fundName" placeholder="Acme Ventures" />
-                </div>
-              </div>
-              
-              <div className="space-y-2">
-                <Label htmlFor="role">Your Role</Label>
-                <Input id="role" placeholder="General Partner" />
-              </div>
-              
-              <div className="space-y-3">
-                <Label>Which product interests you?</Label>
-                <RadioGroup defaultValue="both">
-                  <div className="flex items-center space-x-2">
-                    <RadioGroupItem value="teamprint" id="teamprint" />
-                    <Label htmlFor="teamprint" className="font-normal">TeamPrint™ API</Label>
-                  </div>
-                  <div className="flex items-center space-x-2">
-                    <RadioGroupItem value="platform" id="platform" />
-                    <Label htmlFor="platform" className="font-normal">Wendal Platform</Label>
-                  </div>
-                  <div className="flex items-center space-x-2">
-                    <RadioGroupItem value="both" id="both" />
-                    <Label htmlFor="both" className="font-normal">Both</Label>
-                  </div>
-                  <div className="flex items-center space-x-2">
-                    <RadioGroupItem value="notsure" id="notsure" />
-                    <Label htmlFor="notsure" className="font-normal">Not sure yet</Label>
-                  </div>
-                </RadioGroup>
-              </div>
-              
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div className="space-y-2">
-                  <Label htmlFor="stage">Fund Stage Focus</Label>
-                  <Select>
-                    <SelectTrigger>
-                      <SelectValue placeholder="Select stage" />
-                    </SelectTrigger>
-                    <SelectContent>
-                      <SelectItem value="preseed">Pre-seed</SelectItem>
-                      <SelectItem value="seed">Seed</SelectItem>
-                      <SelectItem value="seriesa">Series A+</SelectItem>
-                      <SelectItem value="multistage">Multi-stage</SelectItem>
-                    </SelectContent>
-                  </Select>
-                </div>
-                <div className="space-y-2">
-                  <Label htmlFor="volume">Annual Application Volume</Label>
-                  <Select>
-                    <SelectTrigger>
-                      <SelectValue placeholder="Select volume" />
-                    </SelectTrigger>
-                    <SelectContent>
-                      <SelectItem value="under100">Under 100</SelectItem>
-                      <SelectItem value="100-500">100–500</SelectItem>
-                      <SelectItem value="500-1000">500–1,000</SelectItem>
-                      <SelectItem value="1000+">1,000+</SelectItem>
-                    </SelectContent>
-                  </Select>
-                </div>
-              </div>
-              
-              <div className="space-y-2">
-                <Label htmlFor="process">Tell us about your current screening process</Label>
-                <Textarea 
-                  id="process" 
-                  placeholder="How do you currently handle inbound applications? What's working? What isn't?"
-                  rows={4}
-                />
-              </div>
-              
-              <Button type="submit" className="w-full rounded-full">
-                Request a Demo
-              </Button>
+            <div
+        data-form-id='2a082453-354e-f111-bec6-000d3a19ad7f'
+        data-form-api-url='https://public-usa.mkt.dynamics.com/api/v1.0/orgs/f79bb57b-ae8d-44a4-b5b9-e86f44a2f198/landingpageforms'
+        data-cached-form-url='https://assets-usa.mkt.dynamics.com/f79bb57b-ae8d-44a4-b5b9-e86f44a2f198/digitalassets/forms/2a082453-354e-f111-bec6-000d3a19ad7f' ></div>
+        <script src = 'https://formui-usa1.mkt.dynamics.com/usa/FormLoader/FormLoader.bundle.js' ></script>
               
               <p className="text-center text-xs text-muted-foreground">
                 All inquiries are kept confidential.
               </p>
-            </form>
           </div>
         </section>
 
