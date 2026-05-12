@@ -27,6 +27,10 @@ export function SubscribeSection() {
           border: 1px solid var(--border) !important;
           padding-left: 10px !important;
         }
+          input[type="text"] {
+          border: 1px solid var(--border) !important;
+          padding-left: 10px !important;
+        }
         div[data-targetproperty="emailaddress1"] {
           display: flex !important;
         }
