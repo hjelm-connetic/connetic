@@ -12,6 +12,18 @@
     <meta type="xrm/designer/setting" name="type" value="marketing-designer-content-editor-document">
     <meta type="xrm/designer/setting" name="layout-editable" value="marketing-designer-layout-editable">
     <style>
+        /* Connetic Brand Variables */
+        :root {
+            --cv-navy: #25517f;
+            --cv-lime: #a2ce5d;
+            --cv-teal: #2aa4c1;
+            --cv-text-dark: #2A2A2A;
+            --cv-text-medium: #595959;
+            --cv-bg-light: #F4F5F7;
+            --cv-border: #E5E7EB;
+            --cv-radius: 0.5rem;
+        }
+
         .editor-control-layout html {
             box-sizing: border-box;
             background-color: #fff;
@@ -24,34 +36,34 @@
         }
 
         .marketingForm h1 {
-            color: #000;
+            color: var(--cv-text-dark);
             margin: 0px;
             padding: 0px;
             width: 100%;
-            font-family: "Segoe UI", Arial, sans-serif;
+            font-family: 'Roboto', system-ui, sans-serif;
             line-height: 1.25;
             font-size: 28px;
             text-align: center;
         }
 
         .marketingForm h2 {
-            color: #333;
+            color: var(--cv-text-dark);
             margin: 0px;
             padding: 0px;
             width: 100%;
             line-height: 1.25;
-            font-family: "Segoe UI", Arial, sans-serif;
+            font-family: 'Roboto', system-ui, sans-serif;
             font-size: 22px;
             text-align: center;
         }
 
         .marketingForm h3 {
-            color: #000;
+            color: var(--cv-text-dark);
             margin: 0px;
             padding: 0px;
             width: 100%;
             line-height: 1.25;
-            font-family: "Segoe UI", Arial, sans-serif;
+            font-family: 'Roboto', system-ui, sans-serif;
             font-size: 18px;
             text-align: center;
         }
@@ -61,7 +73,7 @@
             padding: 0px;
             line-height: 125%;
             line-height: 1.25;
-            font-family: "Segoe UI", Arial, sans-serif;
+            font-family: 'Poppins', system-ui, sans-serif;
             font-size: 14px;
             text-align: center;
         }
@@ -69,8 +81,13 @@
         .marketingForm a,
         div[data-editorblocktype="Captcha"] td:nth-of-type(2) a {
             text-decoration: none;
-            font-family: "Segoe UI", Arial, sans-serif;
+            font-family: 'Poppins', system-ui, sans-serif;
             font-size: 14px;
+            color: var(--cv-teal);
+        }
+
+        .marketingForm a:hover {
+            color: var(--cv-navy);
         }
 
         .marketingForm .primaryButtonWrapper,
@@ -81,52 +98,63 @@
 
         .marketingForm .primaryButton,
         .submitButton {
-            font-family: "Segoe UI", Arial, sans-serif;
+            font-family: 'Poppins', system-ui, sans-serif;
             font-weight: 600;
             font-size: 13px;
             line-height: 22px;
-            background-color: #1B3A5C;
+            background-color: var(--cv-navy);
             border: none;
-            border-radius: 0px;
+            border-radius: var(--cv-radius);
             color: #ffffff;
             padding: 10px 24px;
             cursor: pointer;
+            transition: background-color 0.2s ease;
+        }
+
+        .marketingForm .primaryButton:hover,
+        .submitButton:hover {
+            background-color: #1e4470;
         }
 
         .marketingForm .secondaryButton {
-            font-family: "Segoe UI", Arial, sans-serif;
-            font-weight: 700;
-            font-size: 16px;
+            font-family: 'Poppins', system-ui, sans-serif;
+            font-weight: 600;
+            font-size: 14px;
             line-height: 22px;
             background-color: #ffffff;
-            border: 1px solid #0082dd;
-            border-radius: 4px;
-            color: #2266e3;
+            border: 1px solid var(--cv-border);
+            border-radius: var(--cv-radius);
+            color: var(--cv-navy);
             padding: 10px 20px;
             margin: 0px;
             cursor: pointer;
+            transition: background-color 0.2s ease;
+        }
+
+        .marketingForm .secondaryButton:hover {
+            background-color: var(--cv-bg-light);
         }
 
         .marketingForm .error {
-            font-family: Arial, Verdana, sans-serif;
-            font-weight: bold;
-            font-size: 8px;
-            margin: 0px;
+            font-family: 'Poppins', system-ui, sans-serif;
+            font-weight: 600;
+            font-size: 11px;
+            margin: 4px 0px 0px 0px;
             padding: 0px;
-            color: #a80000;
+            color: #ef4444;
         }
 
         .zero-state-container span {
-            font-family: "Segoe UI", Arial, sans-serif;
+            font-family: 'Poppins', system-ui, sans-serif;
             font-weight: 600;
             font-size: 20px;
             line-height: 26px;
-            color: #242424;
+            color: var(--cv-text-dark);
         }
 
         form.marketingForm {
-            color: #000;
-            font-family: "Segoe UI", Arial, sans-serif;
+            color: var(--cv-text-dark);
+            font-family: 'Poppins', system-ui, sans-serif;
             font-size: 14px;
         }
 
@@ -257,12 +285,12 @@
         .multiOptionSetFormFieldBlock label.block-label *,
         .consentBlock label p,
         .passesBlock label {
-            font-family: "Segoe UI", Arial, sans-serif;
+            font-family: 'Poppins', system-ui, sans-serif;
             font-size: 11px;
             font-weight: 600;
             letter-spacing: 0.07em;
             text-transform: uppercase;
-            color: #737373;
+            color: var(--cv-text-medium);
         }
 
         .textFormFieldBlock label,
@@ -339,17 +367,40 @@
         .marketingForm textarea,
         div[data-editorblocktype="Captcha"] input,
         .passesBlock select {
-            font-family: "Segoe UI", Arial, sans-serif;
+            font-family: 'Poppins', system-ui, sans-serif;
             font-size: 13px;
             padding: 9px 12px;
             background-color: #ffffff;
-            border: 1px solid #d0ccc9;
-            border-radius: 4px;
+            border: 1px solid var(--cv-border);
+            border-radius: var(--cv-radius);
             display: block;
             width: 100%;
             height: 100%;
             box-sizing: border-box;
             flex: 2 1 20%;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
+            color: var(--cv-text-dark);
+        }
+
+        .optionSetFormFieldBlock select:focus,
+        .textFormFieldBlock input:focus,
+        .dateTimeFormFieldBlock input:focus,
+        .lookupFormFieldBlock input:focus,
+        .marketingForm textarea:focus,
+        div[data-editorblocktype="Captcha"] input:focus,
+        .passesBlock select:focus {
+            outline: none;
+            border-color: var(--cv-teal);
+            box-shadow: 0 0 0 3px rgba(42, 164, 193, 0.15);
+        }
+
+        .optionSetFormFieldBlock select::placeholder,
+        .textFormFieldBlock input::placeholder,
+        .dateTimeFormFieldBlock input::placeholder,
+        .lookupFormFieldBlock input::placeholder,
+        .marketingForm textarea::placeholder {
+            color: var(--cv-text-medium);
+            opacity: 0.7;
         }
 
         .optionSetFormFieldBlock select:has(option[hidden]:checked),
@@ -379,23 +430,27 @@
 
         .optionSetFormFieldBlock select,
         .passesBlock select {
-            background-image: url(data\003a image/svg+xml\003b base64,PHN2ZyB3aWR0aD0iMTIiIGhlaWdodD0iNyIgdmlld0JveD0iMCAwIDEyIDciIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxwYXRoIGQ9Ik02IDYuNzA4OThMMC4xNDY0ODQgMC44NTU0NjlMMC44NTU0NjkgMC4xNDY0ODRMNiA1LjI5MTAyTDExLjE0NDUgMC4xNDY0ODRMMTEuODUzNSAwLjg1NTQ2OUw2IDYuNzA4OThaIiBmaWxsPSIjNjA1RTVDIi8+Cjwvc3ZnPgo=);
+            background-image: url("data:image/svg+xml,%3Csvg width='12' height='7' viewBox='0 0 12 7' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M6 6.70898L0.146484 0.855469L0.855469 0.146484L6 5.29102L11.1445 0.146484L11.8535 0.855469L6 6.70898Z' fill='%23595959'/%3E%3C/svg%3E");
             background-repeat: no-repeat;
-            background-position-x: 98%;
+            background-position-x: calc(100% - 12px);
             background-position-y: center;
             appearance: none;
+            padding-right: 36px;
+            cursor: pointer;
         }
 
         .optionSetFormFieldBlock select option,
         .passesBlock select option {
-            background-color: #faf9f8;
+            background-color: #ffffff;
+            color: var(--cv-text-dark);
+            padding: 8px 12px;
         }
 
         .twoOptionFormFieldBlock div.radiobuttons,
         .twoOptionFormFieldBlock div.twooption_checkbox,
         .optionSetFormFieldBlock div.radiobuttons,
         .multiOptionSetFormFieldBlock fieldset {
-            font-family: "Segoe UI", Arial, sans-serif;
+            font-family: 'Poppins', system-ui, sans-serif;
             font-size: 14px;
             border: none;
             display: flex;
@@ -426,27 +481,30 @@
 
         .twoOptionFormFieldBlock div.radiobuttons div label,
         .optionSetFormFieldBlock div.radiobuttons div label {
-            font-family: "Segoe UI", Arial, sans-serif;
+            font-family: 'Poppins', system-ui, sans-serif;
             font-size: 14px;
             font-weight: 400;
             line-height: 20px;
+            color: var(--cv-text-dark);
         }
 
         .twoOptionFormFieldBlock div.twooption_checkbox div label,
         .twoOptionFormFieldBlock div.twooption_checkbox div label div,
         .consentBlock div label p {
-            font-family: "Segoe UI", Arial, sans-serif;
+            font-family: 'Poppins', system-ui, sans-serif;
             font-size: 14px;
             font-weight: 400;
             line-height: 20px;
+            color: var(--cv-text-dark);
         }
 
         .eventSessions div.eventSession div label,
         .eventSessions div.eventSession div label div {
-            font-family: "Segoe UI", Arial, sans-serif;
+            font-family: 'Poppins', system-ui, sans-serif;
             font-size: 14px;
-            font-weight: bold;
+            font-weight: 600;
             line-height: 20px;
+            color: var(--cv-text-dark);
         }
 
         .multiOptionSetFormFieldBlock fieldset>div>label {
@@ -549,12 +607,13 @@
         .consentBlock div input {
             margin: 0px;
             box-sizing: border-box;
-            width: 20px;
-            height: 20px;
-            border: 1px solid #323130;
-            border-radius: 2px;
-            accent-color: #0078d4;
+            width: 18px;
+            height: 18px;
+            border: 1px solid var(--cv-border);
+            border-radius: 4px;
+            accent-color: var(--cv-navy);
             flex-shrink: 0;
+            cursor: pointer;
         }
 
         .eventSessions {
@@ -585,9 +644,9 @@
         }
 
         .marketingForm li {
-            font-family: Arial, Verdana, sans-serif;
+            font-family: 'Poppins', system-ui, sans-serif;
             font-size: 14px;
-            color: #000;
+            color: var(--cv-text-dark);
             line-height: inherit;
             font-weight: normal;
             text-align: left;
@@ -771,10 +830,12 @@
 
         .phoneFormFieldBlock label,
         .phoneFormFieldBlock label * {
-            font-family: "Segoe UI", Arial, sans-serif;
-            font-size: 16px;
+            font-family: 'Poppins', system-ui, sans-serif;
+            font-size: 11px;
             font-weight: 600;
-            color: #323130;
+            letter-spacing: 0.07em;
+            text-transform: uppercase;
+            color: var(--cv-text-medium);
         }
 
         .phoneFormFieldBlock label {
@@ -814,8 +875,8 @@
             align-items: center;
             flex-direction: row;
             box-sizing: border-box;
-            border: 1px solid #e1dfdd;
-            border-radius: 2px;
+            border: 1px solid var(--cv-border);
+            border-radius: var(--cv-radius);
             justify-content: center;
             background-color: transparent;
             overflow: hidden;
