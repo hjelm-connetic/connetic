@@ -29,6 +29,7 @@ import {
   SelectValue,
 } from "@/components/ui/select"
 import { useState } from "react"
+import WendalInquiryDynamicsForm from "@/components/dynamics-form"
 
 export default function LicensingPage() {
   const [formData, setFormData] = useState({
@@ -169,6 +170,7 @@ export default function LicensingPage() {
                       </div>
                     ))}
                   </div>
+                  <WendalInquiryDynamicsForm/>
                   
                   <Button className="rounded-full" asChild>
                     <a href="#contact">
