@@ -169,9 +169,7 @@ export default function LicensingPage() {
                         <span className="text-sm text-muted-foreground">{item}</span>
                       </div>
                     ))}
-                  </div>
-                  <WendalInquiryDynamicsForm/>
-                  
+                  </div>                  
                   <Button className="rounded-full" asChild>
                     <a href="#contact">
                       Request a Demo
@@ -483,6 +481,7 @@ export default function LicensingPage() {
               </p>
             </div>
             
+                  <WendalInquiryDynamicsForm/>
            
               
               <p className="text-center text-xs text-muted-foreground">
