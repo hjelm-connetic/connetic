@@ -116,10 +116,10 @@ export default function WendalPage() {
                   </a>
                 </Button>
                 <Button asChild variant="outline" size="lg" className="rounded-full px-8">
-                  <Link href="/wendal/licensing">
+                  <a href="/wendal/licensing">
                     License Wendal for Your Fund
                     <ArrowRight className="ml-2 w-4 h-4" />
-                  </Link>
+                  </a>
                 </Button>
               </div>
             </div>
@@ -387,10 +387,10 @@ export default function WendalPage() {
                 </a>
               </Button>
               <Button asChild variant="outline" size="lg" className="rounded-full px-8">
-                <Link href="/wendal/licensing">
+                <a href="/wendal/licensing">
                   License Wendal
                   <ArrowRight className="ml-2 w-4 h-4" />
-                </Link>
+                </a>
               </Button>
             </div>
           </div>

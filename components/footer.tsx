@@ -90,12 +90,21 @@ export function Footer() {
             <ul className="space-y-3">
               {navigation.resources.map((item) => (
                 <li key={item.name}>
-                  <Link
-                    href={item.href}
-                    className="text-sm text-muted-foreground hover:text-foreground transition-colors no-underline"
-                  >
-                    {item.name}
-                  </Link>
+                  {item.href === "/insights" ? (
+                    <a
+                      href={item.href}
+                      className="text-sm text-muted-foreground hover:text-foreground transition-colors no-underline"
+                    >
+                      {item.name}
+                    </a>
+                  ) : (
+                    <Link
+                      href={item.href}
+                      className="text-sm text-muted-foreground hover:text-foreground transition-colors no-underline"
+                    >
+                      {item.name}
+                    </Link>
+                  )}
                 </li>
               ))}
             </ul>

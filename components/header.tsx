@@ -94,6 +94,14 @@ export function Header() {
                   </div>
                 )}
               </div>
+            ) : item.href === "/insights" ? (
+              <a
+                key={item.name}
+                href={item.href}
+                className="text-sm text-muted-foreground hover:text-foreground transition-colors no-underline"
+              >
+                {item.name}
+              </a>
             ) : (
               <Link
                 key={item.name}
@@ -151,6 +159,15 @@ export function Header() {
                     </div>
                   )}
                 </div>
+              ) : item.href === "/insights" ? (
+                <a
+                  key={item.name}
+                  href={item.href}
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="block py-3 text-base text-muted-foreground hover:text-foreground transition-colors no-underline"
+                >
+                  {item.name}
+                </a>
               ) : (
                 <Link
                   key={item.name}
