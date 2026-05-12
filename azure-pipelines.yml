@@ -1,0 +1,34 @@
+trigger:
+- main
+
+pool:
+  vmImage: ubuntu-latest
+
+steps:
+- task: NodeTool@0
+  inputs:
+    versionSpec: '22.x'
+  displayName: 'Install Node.js'
+
+- script: |
+    corepack enable
+    corepack prepare pnpm@9 --activate
+  displayName: 'Install pnpm 9'
+
+- script: npm install -g vercel
+  displayName: 'Install Vercel CLI'
+
+- script: vercel link --yes --token=$VERCEL_TOKEN
+  displayName: 'Vercel Link'
+  env:
+    VERCEL_TOKEN: $(VERCEL_TOKEN)
+
+- script: |
+    vercel pull --yes --environment=production --token=$VERCEL_TOKEN
+    vercel build --prod --token=$VERCEL_TOKEN
+    vercel deploy --prebuilt --prod --token=$VERCEL_TOKEN
+  displayName: 'Deploy to Vercel'
+  env:
+    VERCEL_TOKEN: $(VERCEL_TOKEN)
+    VERCEL_ORG_ID: team_VbBrfkDD24ZZCLK0wwDwyMBx
+    VERCEL_PROJECT_ID: prj_29vgy7ESRX7t0RitA6IsVNctbqD9
