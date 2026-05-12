@@ -282,19 +282,17 @@ export default function PortfolioPage() {
                 rel={company.website ? "noopener noreferrer" : undefined}
                 className={`group relative p-6 rounded-2xl border bg-muted/20 border-border/50 hover:bg-muted/40 transition-all duration-300 hover:border-primary/50 no-underline block ${company.website ? "cursor-pointer" : "cursor-default"}`}
               >
-                {/* Exited badge */}
-                {company.exited && (
-                  <div className="mb-4">
-                    <span className="px-2 py-0.5 text-xs font-medium bg-[#3db688]/20 text-[#3db688] rounded-full">
+                {/* Company Name & Exit Badge */}
+                <div className="flex items-center justify-between gap-3">
+                  <h3 className="text-xl font-medium text-foreground group-hover:text-primary transition-colors">
+                    {company.company}
+                  </h3>
+                  {company.exited && (
+                    <span className="px-2 py-0.5 text-xs font-medium bg-[#3db688]/20 text-[#3db688] rounded-full shrink-0">
                       Exited
                     </span>
-                  </div>
-                )}
-
-                {/* Company Name */}
-                <h3 className="text-xl font-medium text-foreground group-hover:text-primary transition-colors">
-                  {company.company}
-                </h3>
+                  )}
+                </div>
 
                 {/* Industry Tag */}
                 <div className="mt-3">
