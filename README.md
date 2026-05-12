@@ -1,2 +1,0 @@
-# connetic
-Connetic Ventures Work
