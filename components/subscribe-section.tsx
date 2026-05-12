@@ -26,10 +26,12 @@ export function SubscribeSection() {
         input[type="email"] {
           border: 1px solid var(--border) !important;
           padding-left: 10px !important;
+          font-size: 14px;
         }
           input[type="text"] {
           border: 1px solid var(--border) !important;
           padding-left: 10px !important;
+          font-size: 14px;
         }
         div[data-targetproperty="emailaddress1"] {
           display: flex !important;
