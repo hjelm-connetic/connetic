@@ -82,18 +82,37 @@ export function Header() {
                 {wendalDropdownOpen && (
                   <div className="absolute top-full left-0 mt-2 w-44 py-2 bg-background border border-border rounded-lg shadow-lg">
                     {item.dropdown.map((subItem) => (
-                      <Link
-                        key={subItem.name}
-                        href={subItem.href}
-                        onClick={() => setWendalDropdownOpen(false)}
-                        className="block px-4 py-2 text-sm text-muted-foreground hover:text-foreground hover:bg-muted/50 transition-colors no-underline"
-                      >
-                        {subItem.name}
-                      </Link>
+                      subItem.href === "/wendal/licensing" ? (
+                        <a
+                          key={subItem.name}
+                          href={subItem.href}
+                          onClick={() => setWendalDropdownOpen(false)}
+                          className="block px-4 py-2 text-sm text-muted-foreground hover:text-foreground hover:bg-muted/50 transition-colors no-underline"
+                        >
+                          {subItem.name}
+                        </a>
+                      ) : (
+                        <Link
+                          key={subItem.name}
+                          href={subItem.href}
+                          onClick={() => setWendalDropdownOpen(false)}
+                          className="block px-4 py-2 text-sm text-muted-foreground hover:text-foreground hover:bg-muted/50 transition-colors no-underline"
+                        >
+                          {subItem.name}
+                        </Link>
+                      )
                     ))}
                   </div>
                 )}
               </div>
+            ) : item.href === "/insights" ? (
+              <a
+                key={item.name}
+                href={item.href}
+                className="text-sm text-muted-foreground hover:text-foreground transition-colors no-underline"
+              >
+                {item.name}
+              </a>
             ) : (
               <Link
                 key={item.name}
@@ -136,21 +155,44 @@ export function Header() {
                   {mobileWendalOpen && (
                     <div className="pl-4 space-y-1">
                       {item.dropdown.map((subItem) => (
-                        <Link
-                          key={subItem.name}
-                          href={subItem.href}
-                          onClick={() => {
-                            setMobileMenuOpen(false)
-                            setMobileWendalOpen(false)
-                          }}
-                          className="block py-2 text-sm text-muted-foreground hover:text-foreground transition-colors no-underline"
-                        >
-                          {subItem.name}
-                        </Link>
+                        subItem.href === "/wendal/licensing" ? (
+                          <a
+                            key={subItem.name}
+                            href={subItem.href}
+                            onClick={() => {
+                              setMobileMenuOpen(false)
+                              setMobileWendalOpen(false)
+                            }}
+                            className="block py-2 text-sm text-muted-foreground hover:text-foreground transition-colors no-underline"
+                          >
+                            {subItem.name}
+                          </a>
+                        ) : (
+                          <Link
+                            key={subItem.name}
+                            href={subItem.href}
+                            onClick={() => {
+                              setMobileMenuOpen(false)
+                              setMobileWendalOpen(false)
+                            }}
+                            className="block py-2 text-sm text-muted-foreground hover:text-foreground transition-colors no-underline"
+                          >
+                            {subItem.name}
+                          </Link>
+                        )
                       ))}
                     </div>
                   )}
                 </div>
+              ) : item.href === "/insights" ? (
+                <a
+                  key={item.name}
+                  href={item.href}
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="block py-3 text-base text-muted-foreground hover:text-foreground transition-colors no-underline"
+                >
+                  {item.name}
+                </a>
               ) : (
                 <Link
                   key={item.name}
